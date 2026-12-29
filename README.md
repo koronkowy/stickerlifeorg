@@ -1,13 +1,66 @@
-# stickerlife.org
+<p>
+<img width="79%" alt="The stickerlife.org home page on a computer, a wall of scanned stickers with a small menu on the left" src=".github/screenshot.jpg">
+<img width="19.3%" alt="The stickerlife.org home page on a phone, one column of stickers with the menu on top" src=".github/screenshot-phone.jpg">
+</p>
 
-A web archive of stickers in and around #infosec.
+Location: https://koronkowy.github.io/stickerlifeorg/
 
-- `stickers/` holds one JSON file per sticker. The file name is the sticker's `id` and its web address (`/s/<id>/`), so it never changes once published.
-- `site/` is the page itself. `build.mjs` puts the two together, and GitHub publishes the result when `main` changes.
-- Pictures are not in this repository. They live in storage as `web/<id>.jpg` (up to 1280 px wide) and `thumb/<id>.jpg` (500 px wide), under the address in `config.json`.
+stickerlife.org
+========
 
-Fields: `id`, `added`, `title`, `year`, `event`, `evs`, `location`, `place`, `path`, `creator`, `ck`, `mailed`, `credit`, `bg`, `extra`, `alt`, `w`, `h`. Only `id`, `added`, `title`, `alt`, `w` and `h` are required. Leave out what is not known.
+This is a web archive of stickers in and around the #infosec community, whether they came from cons, from the creators themselves, or from hackerspaces. You can search all of them, or browse by year, event, location, and creator. Some details are blank, because I would rather leave a gap than guess.
 
-Check the files with `node build.mjs --check`.
+It used to live on Tumblr. Now it's a little GitHub page like my other projects.
 
-Bluesky posts wait in `bluesky/queue/` (see the note there).
+How To Submit
+===============
+
+If you made one of these stickers, or know the story behind one, please tell me! You can:
+
+- Message [@stickerlife.org](https://bsky.app/profile/stickerlife.org) on Bluesky
+
+- Email admin@stickerlife.org
+
+- Create an issue here
+
+How It Works
+===============
+
+- `stickers/` - One JSON file per sticker. The file name is the sticker's `id` and its web address (`/s/<id>/`), so it never changes once published
+
+- `site/` - The page itself
+
+- `build.mjs` - Puts the two together. GitHub publishes the result when `main` changes
+
+- `config.json` - The site's address and where the pictures live
+
+- `bluesky/` - Posts waiting to go out on Bluesky, see [the note there](bluesky/queue/README.md)
+
+Pictures are not in this repo. They live in storage as `web/<id>.jpg` (up to 1280 px wide) and `thumb/<id>.jpg` (500 px wide), under the address in `config.json`.
+
+Sticker Fields
+===============
+
+Only these are required:
+
+- `id`, `added`, `title`, `alt`, `w`, `h`
+
+Everything else is optional, so leave out what is not known:
+
+- `year`, `event`, `evs`, `location`, `place`, `path`, `creator`, `ck`, `mailed`, `credit`, `bg`, `extra`
+
+To check the files, run:
+
+```bash
+node build.mjs --check
+```
+
+Future
+===============
+
+More stickers and more context! Maybe some Instagram or TikTok posts to go with the Bluesky ones.
+
+Support
+===============
+
+If you like the archive, you can [donate here](https://donorbox.org/support-stickerlife-org).
