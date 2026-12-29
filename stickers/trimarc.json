@@ -1,0 +1,21 @@
+{
+ "id": "trimarc",
+ "added": "2020-08-23T23:54:48Z",
+ "title": "TRIMARC",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DCSTICKERSWAP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "w": 500,
+ "h": 505,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Round logo of a snarling, big-cat-like head in white against red and black, with \"Trimarc\" across the front."
+}

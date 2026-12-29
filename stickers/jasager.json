@@ -1,0 +1,22 @@
+{
+ "id": "jasager",
+ "added": "2020-08-30T09:40:03Z",
+ "title": "Jasager",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DCSTICKERSWAP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "bg": "See: https://twitter.com/jasager",
+ "w": 500,
+ "h": 504,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Angry cartoon pineapple in a metal helmet, holding a sword and a round wooden shield. The word \"Jasager\" sits below a small antenna."
+}

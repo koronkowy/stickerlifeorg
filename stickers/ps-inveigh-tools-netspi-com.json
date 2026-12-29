@@ -1,0 +1,22 @@
+{
+ "id": "ps-inveigh-tools-netspi-com",
+ "added": "2021-02-12T10:25:40Z",
+ "title": "PS> Inveigh, tools.netspi.com",
+ "year": "2019",
+ "event": "Portland OWASP 2019 Training Day",
+ "location": "Portland, OR",
+ "place": "Portland, OR",
+ "bg": "Official sticker from NetSPI found at Portland OWASP’s annual Training Day on the misc. vendor table. See: https://blog.netspi.com/inveigh-whats-new-in-version-1-4/",
+ "w": 500,
+ "h": 101,
+ "evs": [
+  [
+   "OWASP",
+   [
+    "Portland OWASP 2019 Training Day"
+   ]
+  ]
+ ],
+ "path": "United States/Oregon/Portland",
+ "alt": "Black strip with \"INVEIGH\" in heavy white capitals. A PowerShell prompt, \"PS>\", is turned sideways at the left, and tools.netspi.com is in tiny text."
+}

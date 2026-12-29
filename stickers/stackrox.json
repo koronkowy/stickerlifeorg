@@ -1,0 +1,23 @@
+{
+ "id": "stackrox",
+ "added": "2020-09-17T04:11:22Z",
+ "title": "StackRox",
+ "year": "2019",
+ "event": "BlackHat USA 2019",
+ "location": "Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "credit": "https://twitter.com/devBioS",
+ "bg": "This sticker is from the vendor area at BHUSA 2019.",
+ "w": 500,
+ "h": 113,
+ "evs": [
+  [
+   "Black Hat",
+   [
+    "BlackHat USA 2019"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "The StackRox logo: dark blue slabs fanned out like a rock, beside the company name."
+}

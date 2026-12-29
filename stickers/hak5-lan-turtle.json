@@ -1,0 +1,22 @@
+{
+ "id": "hak5-lan-turtle",
+ "added": "2020-08-10T23:28:04Z",
+ "title": "HAK5 LAN Turtle",
+ "year": "2018",
+ "event": "DEFCON 26",
+ "location": "Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "bg": "This sticker was picked up at DC26 and is the artistic rendition of the LAN Turtle by HAK5 (https://shop.hak5.org/products/lan-turtle)",
+ "w": 500,
+ "h": 374,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 26"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Swimming green sea turtle with a circuit-board shell, trailing cables and wearing a red scarf tied like a bandit's."
+}

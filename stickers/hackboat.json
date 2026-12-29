@@ -1,0 +1,25 @@
+{
+ "id": "hackboat",
+ "added": "2020-08-11T03:22:27Z",
+ "title": "Hackboat",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DC503 Party, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "creator": "Melinda from https://twitter.com/ctrlhpdx",
+ "ck": "Melinda",
+ "bg": "These stickers were part of the VIP badge for the DC27 DC503 party. See: https://hackboat.org/ and https://twitter.com/HackBoatPDX",
+ "w": 500,
+ "h": 494,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27",
+    "DEFCON Groups"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Round navy sticker with a yellow anchor wrapped in a network cable that ends in a plug. It is ringed with # signs and reads \"0x7E3\" and \"hackboat.org\", with a small sailboat and dots."
+}

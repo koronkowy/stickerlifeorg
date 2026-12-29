@@ -1,0 +1,22 @@
+{
+ "id": "paranoids",
+ "added": "2024-07-22T15:14:35Z",
+ "title": "Paranoids",
+ "year": "2019",
+ "event": "ToorCon 21",
+ "location": "San Diego, CA",
+ "place": "San Diego, CA",
+ "bg": "The Paranoids are Yahoo’s information security team. See: https://www.yahooinc.com/technology/paranoids",
+ "w": 691,
+ "h": 1300,
+ "alt": "Black and white sticker in the shape of a keyhole. The whole shape is built from hand-drawn lettering that repeats the team’s name in many languages and scripts, starting with “The Paranoids” at the top. Two narrowed white eyes glare out from the round upper part.",
+ "evs": [
+  [
+   "ToorCon",
+   [
+    "ToorCon 21"
+   ]
+  ]
+ ],
+ "path": "United States/California/San Diego"
+}

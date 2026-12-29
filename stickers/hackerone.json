@@ -1,0 +1,22 @@
+{
+ "id": "hackerone",
+ "added": "2021-07-01T06:00:05Z",
+ "title": "Hackerone",
+ "year": "2018",
+ "event": "IT SA Conference",
+ "location": "Hackerone Vendor Booth, Germany (https://www.it-sa.de/en)",
+ "place": "Germany",
+ "credit": "https://twitter.com/devBioS",
+ "w": 500,
+ "h": 129,
+ "evs": [
+  [
+   "it-sa",
+   [
+    "IT SA Conference"
+   ]
+  ]
+ ],
+ "path": "Germany",
+ "alt": "The HackerOne logo in black on white, with a 1 hidden inside the letter H."
+}

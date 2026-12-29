@@ -1,0 +1,22 @@
+{
+ "id": "iot-hacker",
+ "added": "2020-08-24T00:59:13Z",
+ "title": "IOT Hacker",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DCSTICKERSWAP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "bg": "See: https://systemoverlord.com/",
+ "w": 453,
+ "h": 750,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Glowing blue outline of a hooded figure behind a laptop with a skull and crossbones on it. Text reads \"IoT Hacker, https://systemoverlord.com\"."
+}

@@ -1,0 +1,30 @@
+{
+ "id": "wopr-0x0",
+ "added": "2020-08-30T03:18:30Z",
+ "title": "WOPR 0x0",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DCSTICKERSWAP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "creator": "https://twitter.com/ttheveii0x",
+ "ck": "@ttheveii0x",
+ "bg": "See: https://twitter.com/woprsummit",
+ "extra": [
+  [
+   "Interview",
+   "Check out Straithe’s stream with the creator of the sticker here: https://www.twitch.tv/videos/725771501"
+  ]
+ ],
+ "w": 500,
+ "h": 145,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Black strip with a red and white computer panel of lights and circuit lines, centered on the text \"0x0\"."
+}

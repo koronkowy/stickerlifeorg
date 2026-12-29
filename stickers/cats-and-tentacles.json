@@ -1,0 +1,21 @@
+{
+ "id": "cats-and-tentacles",
+ "added": "2020-08-23T00:54:57Z",
+ "title": "Cats and Tentacles",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DCSTICKERSWAP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "w": 500,
+ "h": 521,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Half of a white cat's face with a yellow eye, outlined in purple. The other half is a purple tentacle with circuit-like suckers. Script below reads \"Cats and Tentacles\"."
+}

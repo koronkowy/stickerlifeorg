@@ -1,0 +1,26 @@
+{
+ "id": "circle-city-con",
+ "added": "2020-08-01T18:36:12Z",
+ "title": "Circle City Con",
+ "year": "2019",
+ "event": "BSides Las Vegas 2019",
+ "location": "Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "bg": "Picked this one up at a random table at BSides Las Vegas, 2019. Includes a discount for registering for Circle City Con.",
+ "w": 495,
+ "h": 750,
+ "evs": [
+  [
+   "BSides",
+   [
+    "BSides Las Vegas 2019"
+   ]
+  ],
+  [
+   "CircleCityCon",
+   []
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Round blue Circle City Con logo with the slogan \"It really whips the llama's ass!\" A dashed box below offers a discount code for tickets, for Indianapolis, IN, June 12-14 2020."
+}

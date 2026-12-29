@@ -1,0 +1,22 @@
+{
+ "id": "hack-the-sea-tattoo",
+ "added": "2022-08-27T10:24:57Z",
+ "title": "Hack the Sea Tattoo",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "Hack the Sea Village, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "credit": "https://twitter.com/devBioS",
+ "w": 500,
+ "h": 491,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Temporary tattoo of an anchor wrapped in rope with rays behind it. The banner reads \"Hack the Sea\" backwards, so it comes out the right way round on skin."
+}

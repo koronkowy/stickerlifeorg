@@ -1,0 +1,22 @@
+{
+ "id": "kaomoji",
+ "added": "2020-09-06T08:29:13Z",
+ "title": "kaomoji",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DCSTICKERSWAP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "bg": "See: https://twitter.com/CuteKaomojicom and https://cutekaomoji.com/",
+ "w": 500,
+ "h": 497,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Round white sticker with a smiling face made of typed characters, above the word \"kaomoji\"."
+}

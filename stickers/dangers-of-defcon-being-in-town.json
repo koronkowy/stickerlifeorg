@@ -1,0 +1,28 @@
+{
+ "id": "dangers-of-defcon-being-in-town",
+ "added": "2020-08-06T21:34:43Z",
+ "title": "Dangers of DEFCON Being In Town",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DCSTICKERSWAP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "creator": "https://twitter.com/Growhio1/",
+ "ck": "@Growhio1",
+ "bg": "Someone called out on Twitter that this screenshot of the news in Las Vegas needed to become a sticker, so it did. (See: https://twitter.com/Hyr0n1/status/1159010971639341057?s=20 and https://twitter.com/Growhio1/status/1291524047004672001)",
+ "w": 500,
+ "h": 305,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ],
+  [
+   "Black Hat",
+   []
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Screenshot of a TV news anchor speaking beside a \"Black Hat\" picture labeled \"DEFCON 2019\". The caption reads \"Dangers of DEFCON being in town. You are at risk of getting hacked.\""
+}

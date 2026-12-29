@@ -1,0 +1,22 @@
+{
+ "id": "yes-we-code-github",
+ "added": "2020-12-08T09:12:13Z",
+ "title": "Yes We Code - Github",
+ "year": "2019",
+ "event": "Portland OWASP 2019 Training Day",
+ "location": "Portland, OR",
+ "place": "Portland, OR",
+ "bg": "Found at Portland OWASP’s annual Training Day on the misc. vendor table. See: https://github.com/",
+ "w": 500,
+ "h": 502,
+ "evs": [
+  [
+   "OWASP",
+   [
+    "Portland OWASP 2019 Training Day"
+   ]
+  ]
+ ],
+ "path": "United States/Oregon/Portland",
+ "alt": "GitHub's Octocat mascot in a suit and tie, drawn in red, cream and blue like the Obama \"Hope\" poster. Text reads \"Yes we code\"."
+}

@@ -1,0 +1,21 @@
+{
+ "id": "biohacking-village",
+ "added": "2020-08-09T18:13:01Z",
+ "title": "Biohacking Village",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "Biohacking Village, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "w": 500,
+ "h": 175,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "The Biohacking Village logo: a green DNA strand crossed with a wrench, beside the name in white on black."
+}

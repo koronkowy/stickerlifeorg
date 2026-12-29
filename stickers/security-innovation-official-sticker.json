@@ -1,0 +1,22 @@
+{
+ "id": "security-innovation-official-sticker",
+ "added": "2021-06-29T07:00:07Z",
+ "title": "Security Innovation (official sticker)",
+ "year": "2019",
+ "event": "Portland OWASP 2019 Training Day",
+ "location": "Portland, OR",
+ "place": "Portland, OR",
+ "bg": "Official sticker from Security Innovation found at Portland OWASP’s annual Training Day on the misc. vendor table. See: http://securityinnovation.com/",
+ "w": 500,
+ "h": 564,
+ "evs": [
+  [
+   "OWASP",
+   [
+    "Portland OWASP 2019 Training Day"
+   ]
+  ]
+ ],
+ "path": "United States/Oregon/Portland",
+ "alt": "Pixel art of a man with a red beard, mirrored sunglasses and green shorts, holding a hot dog in each hand. Text reads \"securityinnovation.com\"."
+}

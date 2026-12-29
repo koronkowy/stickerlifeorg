@@ -1,0 +1,27 @@
+{
+ "id": "owasp",
+ "added": "2020-08-08T18:22:49Z",
+ "title": "OWASP",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "Vendor Booth for OWASP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "creator": "https://twitter.com/1dark0ne / https://twitter.com/Stickerum (see: http://www.hotironcreative.com/portfolio/logos/logo_owasp2019.html)",
+ "ck": "1dark1",
+ "w": 500,
+ "h": 388,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ],
+  [
+   "OWASP",
+   []
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Black rectangle covered in green maze-like lines. In the middle is a wasp made of white geometric shapes, with \"OWASP\" on its body."
+}

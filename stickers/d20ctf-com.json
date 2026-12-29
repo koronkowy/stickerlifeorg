@@ -1,0 +1,22 @@
+{
+ "id": "d20ctf-com",
+ "added": "2021-07-01T06:07:12Z",
+ "title": "d20ctf.com",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "credit": "https://twitter.com/devBioS",
+ "w": 500,
+ "h": 248,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "A smiling hot dog with a face, arms and legs lounges on its side in brown trousers, propped on one elbow. Tiny text reads \"d20ctf.com\"."
+}

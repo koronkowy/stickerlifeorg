@@ -1,0 +1,21 @@
+{
+ "id": "avoid-direct-sunlight-labels",
+ "added": "2020-08-11T21:39:48Z",
+ "title": "Avoid Direct Sunlight Labels",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DCSTICKERSWAP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "w": 500,
+ "h": 160,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Three matching labels in a row, each with a smiling sun in sunglasses and the words \"Avoid direct sunlight\"."
+}

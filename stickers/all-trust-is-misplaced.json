@@ -1,0 +1,24 @@
+{
+ "id": "all-trust-is-misplaced",
+ "added": "2020-08-09T18:33:42Z",
+ "title": "All Trust is Misplaced.",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DCSTICKERSWAP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "creator": "https://twitter.com/mauravdl",
+ "ck": "@mauravdl",
+ "bg": "See: https://www.scribblesinsecurity.com/",
+ "w": 500,
+ "h": 471,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "A sly cartoon honey badger sits at a table with a pink laptop decorated with a flower, a bee and honeycomb. Handwriting reads \"All trust is misplaced\", with ScribblesInSecurity.com below."
+}

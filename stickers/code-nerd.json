@@ -1,0 +1,21 @@
+{
+ "id": "code-nerd",
+ "added": "2020-08-21T21:12:09Z",
+ "title": "Code Nerd",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DCSTICKERSWAP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "w": 500,
+ "h": 381,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "The words \"Code Nerd\" in thin green outlined letters, with small dots and connecting lines like a circuit."
+}

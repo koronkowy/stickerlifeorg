@@ -1,0 +1,22 @@
+{
+ "id": "google",
+ "added": "2021-12-11T00:41:27Z",
+ "title": "Google",
+ "year": "2020",
+ "bg": "This sticker came in the package with other items from the 0xCC conference from Melbourne, Australia. The conference went virtual once the COVID-19 pandemic started to develop, and swag was mailed directly to folks registered.",
+ "w": 500,
+ "h": 191,
+ "event": "0xCC 2020",
+ "location": "Virtual, Melbourne, Australia",
+ "place": "Melbourne, Australia",
+ "evs": [
+  [
+   "0xCC",
+   [
+    "0xCC 2020"
+   ]
+  ]
+ ],
+ "path": "Australia/Victoria/Melbourne",
+ "alt": "The Google logo in blue, red, yellow and green letters, cut out along its outline."
+}

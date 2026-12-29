@@ -1,0 +1,21 @@
+{
+ "id": "blue-team-inside",
+ "added": "2023-11-18T02:32:22Z",
+ "title": "Blue Team Inside",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DCSTICKERSWAP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "w": 500,
+ "h": 502,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Parody of the \"Intel Inside\" logo. A hand-drawn blue swoosh circles the words \"blue team inside\" on white."
+}

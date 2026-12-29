@@ -1,0 +1,17 @@
+{
+ "id": "portland-owasp-official-sticker-2",
+ "added": "2020-09-07T07:58:12Z",
+ "title": "Portland OWASP (official sticker)",
+ "creator": "Ian Melven for OWASP Portland (https://twitter.com/imelven and http://twitter.com/PortlandOWASP)",
+ "ck": "Ian Melven",
+ "bg": "This is the old official sticker for Portland OWASP. See: https://www.owasp.org/index.php/Portland",
+ "w": 500,
+ "h": 376,
+ "evs": [
+  [
+   "OWASP",
+   []
+  ]
+ ],
+ "alt": "White card-style sticker with the OWASP wasp logo. Text reads \"OWASP, Open Web Application Security Project, Portland Oregon\", with a web address and @PortlandOWASP."
+}

@@ -1,0 +1,26 @@
+{
+ "id": "k-k-con-1-2019",
+ "added": "2020-09-02T20:52:41Z",
+ "title": "Kākācon #1 2019",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DCSTICKERSWAP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "bg": "See: https://www.kākācon.nz/ and https://twitter.com/kakaconnz/",
+ "w": 500,
+ "h": 505,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ],
+  [
+   "Kākācon",
+   []
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "A large dark parrot with a pale crown perches on a branch. Handwriting reads \"Kākācon #1 2019\", with kākācon.nz below."
+}

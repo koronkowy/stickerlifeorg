@@ -1,0 +1,24 @@
+{
+ "id": "defcon30-boise-idaho",
+ "added": "2022-09-03T05:53:39Z",
+ "title": "DEFCON30, Boise, Idaho",
+ "year": "2022",
+ "event": "DEFCON 30",
+ "location": "DCSTICKERSWAP, Caesars Forum, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "creator": "https://twitter.com/marbasec",
+ "ck": "@marbasec",
+ "bg": "See: https://twitter.com/marbasec/status/1559500172694011905?s=20&t=Vv93TY2MwSR3RuZSmkO0ng",
+ "w": 500,
+ "h": 486,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 30"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "An outline of Idaho packed with googly-eyed cartoon potatoes, with one big potato beside it, on a dark red and green background. Green text reads \"DEFCON30, Boise, Idaho\"."
+}

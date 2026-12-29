@@ -1,0 +1,22 @@
+{
+ "id": "mimikatz",
+ "added": "2020-08-06T02:38:28Z",
+ "title": "mimikatz",
+ "year": "2019",
+ "event": "DEFCON 27",
+ "location": "DCSTICKERSWAP, Las Vegas, NV",
+ "place": "Las Vegas, NV",
+ "bg": "https://twitter.com/gentilkiwi brought these to DC27. See twitter post: (https://twitter.com/gentilkiwi/status/1158495123082285057?s=20)",
+ "w": 500,
+ "h": 503,
+ "evs": [
+  [
+   "DEF CON",
+   [
+    "DEFCON 27"
+   ]
+  ]
+ ],
+ "path": "United States/Nevada/Las Vegas",
+ "alt": "Round sticker of a sliced kiwi fruit covered in output from the mimikatz password tool. Large text reads \"I saw your credentials! again! & again! mimikatz\"."
+}

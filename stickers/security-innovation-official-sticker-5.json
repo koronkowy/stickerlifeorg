@@ -1,0 +1,22 @@
+{
+ "id": "security-innovation-official-sticker-5",
+ "added": "2020-09-17T04:01:18Z",
+ "title": "Security Innovation (official sticker)",
+ "year": "2019",
+ "event": "Portland OWASP 2019 Training Day",
+ "location": "Portland, OR",
+ "place": "Portland, OR",
+ "bg": "Official sticker from Security Innovation found at Portland OWASP’s annual Training Day on the misc. vendor table. See: http://securityinnovation.com/",
+ "w": 469,
+ "h": 750,
+ "evs": [
+  [
+   "OWASP",
+   [
+    "Portland OWASP 2019 Training Day"
+   ]
+  ]
+ ],
+ "path": "United States/Oregon/Portland",
+ "alt": "The Security Innovation logo: a blue padlock shaped from a letter S, with a black letter i as the keyhole."
+}

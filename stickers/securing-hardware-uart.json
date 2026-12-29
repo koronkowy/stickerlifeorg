@@ -1,0 +1,24 @@
+{
+ "id": "securing-hardware-uart",
+ "added": "2020-09-09T09:50:19Z",
+ "title": "Securing Hardware - UART",
+ "year": "2019",
+ "event": "Portland OWASP 2019 Training Day",
+ "location": "Portland, OR",
+ "place": "Portland, OR",
+ "creator": "Joe FitzPatrick (https://twitter.com/securelyfitz)",
+ "ck": "Joe FitzPatrick",
+ "bg": "This sticker was given out during Joe Fitz’s training course, Applied Physical Attacks on Embedded Systems, Introductory Version sponsored by New Relic. See: https://securinghardware.com/",
+ "w": 500,
+ "h": 351,
+ "evs": [
+  [
+   "OWASP",
+   [
+    "Portland OWASP 2019 Training Day"
+   ]
+  ]
+ ],
+ "path": "United States/Oregon/Portland",
+ "alt": "White oval in the style of a European country sticker, with \"UART\" in heavy black letters and https://securinghardware.com below."
+}
