@@ -1,5 +1,7 @@
-<img width="1440" alt="The stickerlife.org home page, a wall of scanned stickers with a small menu on the left" src=".github/screenshot.jpg">
-
+<p>
+<img width="79%" alt="The stickerlife.org home page on a computer, a wall of scanned stickers with a small menu on the left" src=".github/screenshot.jpg">
+<img width="19.3%" alt="The stickerlife.org home page on a phone, one column of stickers with the menu on top" src=".github/screenshot-phone.jpg">
+</p>
 
 Location: https://koronkowy.github.io/stickerlifeorg/
 
