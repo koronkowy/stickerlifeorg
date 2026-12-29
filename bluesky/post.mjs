@@ -29,7 +29,8 @@ if(!q){console.log('Everything due has been posted.');process.exit(0)}
 const im=await fetch(cfg.images+'/web/'+q.id+'.jpg');if(!im.ok)throw Error('picture '+im.status);
 const {blob}=await call('com.atproto.repo.uploadBlob',{method:'POST',headers:{'content-type':'image/jpeg',...auth},body:Buffer.from(await im.arrayBuffer())});
 const B=t=>Buffer.byteLength(t),start=B(q.text)-B(q.short);
+const tags=[...q.text.matchAll(/(?<=^|\s)#([\p{L}\p{N}_]*\p{L}[\p{L}\p{N}_]*)/gu)].map(m=>{const i=B(q.text.slice(0,m.index));return{index:{byteStart:i,byteEnd:i+B(m[0])},features:[{$type:'app.bsky.richtext.facet#tag',tag:m[1]}]}});
 await post('com.atproto.repo.createRecord',{repo:me.did,collection:'app.bsky.feed.post',record:{$type:'app.bsky.feed.post',text:q.text,langs:['en'],createdAt:new Date().toISOString(),
- facets:[{index:{byteStart:start,byteEnd:start+B(q.short)},features:[{$type:'app.bsky.richtext.facet#link',uri:q.link}]}],
+ facets:[...tags,{index:{byteStart:start,byteEnd:start+B(q.short)},features:[{$type:'app.bsky.richtext.facet#link',uri:q.link}]}],
  embed:{$type:'app.bsky.embed.images',images:[{alt:q.s.alt,image:blob,aspectRatio:{width:q.s.w,height:q.s.h}}]}}},auth);
 console.log('Posted '+q.id);
