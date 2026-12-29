@@ -1,0 +1,14 @@
+name: Bluesky
+on:
+  schedule: [{cron: '17,47 * * * *'}]
+  workflow_dispatch:
+permissions: {contents: read}
+concurrency: {group: bluesky}
+jobs:
+  post:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: node bluesky/post.mjs
+        env: {BLUESKY_APP_PASSWORD: '${{ secrets.BLUESKY_APP_PASSWORD }}'}

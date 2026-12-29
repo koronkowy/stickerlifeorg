@@ -8,8 +8,8 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: node build.mjs --check
+      - uses: actions/checkout@v5
+      - run: node build.mjs --check && node bluesky/post.mjs --check
   publish:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: check
@@ -18,7 +18,7 @@ jobs:
     environment: {name: github-pages, url: '${{ steps.d.outputs.page_url }}'}
     concurrency: {group: pages}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: node build.mjs
       - uses: actions/upload-pages-artifact@v3
         with: {path: dist}

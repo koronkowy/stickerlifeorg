@@ -9,3 +9,5 @@ A web archive of stickers in and around #infosec.
 Fields: `id`, `added`, `title`, `year`, `event`, `evs`, `location`, `place`, `path`, `creator`, `ck`, `mailed`, `credit`, `bg`, `extra`, `alt`, `w`, `h`. Only `id`, `added`, `title`, `alt`, `w` and `h` are required. Leave out what is not known.
 
 Check the files with `node build.mjs --check`.
+
+Bluesky posts wait in `bluesky/queue/` (see the note there).
