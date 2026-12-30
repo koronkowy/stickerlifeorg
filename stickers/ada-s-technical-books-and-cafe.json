@@ -3,17 +3,17 @@
  "added": "2021-02-11T07:36:18Z",
  "title": "Ada’s Technical Books and Cafe",
  "year": "2018",
- "event": "Hushcon (West) 2018",
+ "event": "HushCon West 2018",
  "location": "Neumos, Seattle, WA",
  "place": "Seattle, WA",
- "bg": "Ada’s is a bookstore, café and coworking space on Capitol Hill in Seattle. Found on the sticker table inside of Neumos on the way into the speaker stage. HushCon is an invite-only hacker con held in Seattle and New York (https://hushcon.com). See: https://www.seattletechnicalbooks.com",
+ "bg": "Ada’s is a bookstore, café and coworking space on Capitol Hill in Seattle. Found on the sticker table inside of Neumos on the way into the speaker stage. HushCon is an invite-only hacker con, with HushCon West in Seattle and HushCon East in New York (https://hushcon.com). See: https://www.seattletechnicalbooks.com",
  "w": 500,
  "h": 208,
  "evs": [
   [
-   "Hushcon",
+   "HushCon",
    [
-    "Hushcon (West) 2018"
+    "HushCon West 2018"
    ]
   ]
  ],
