@@ -1,0 +1,22 @@
+{
+ "id": "nsa-monitored-device",
+ "added": "2026-12-30T08:35:44Z",
+ "title": "NSA Monitored Device",
+ "year": "2019",
+ "event": "ToorCon 21",
+ "location": "San Diego, CA",
+ "place": "San Diego, CA",
+ "path": "United States/California/San Diego",
+ "evs": [
+  [
+   "ToorCon",
+   [
+    "ToorCon 21"
+   ]
+  ]
+ ],
+ "bg": "This is a parody of the National Security Agency’s seal.",
+ "alt": "Round sticker of the National Security Agency seal: a bald eagle with a striped shield stands on a silver key, on dark blue with a gold border. The text around it reads \"National Security Agency\" and \"Monitored Device\".",
+ "w": 1280,
+ "h": 1229
+}

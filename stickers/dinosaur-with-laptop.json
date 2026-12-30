@@ -1,0 +1,23 @@
+{
+ "id": "dinosaur-with-laptop",
+ "added": "2026-12-30T08:34:44Z",
+ "title": "Dinosaur with Laptop",
+ "year": "2019",
+ "event": "ToorCon 21",
+ "location": "San Diego, CA",
+ "place": "San Diego, CA",
+ "path": "United States/California/San Diego",
+ "evs": [
+  [
+   "ToorCon",
+   [
+    "ToorCon 21"
+   ]
+  ]
+ ],
+ "creator": "https://bsky.app/profile/alkalinered.bsky.social",
+ "ck": "@alkalinered",
+ "alt": "A green cartoon dinosaur in a spiky purple hoodie types on a light blue laptop, with one small fang showing. Text below reads \"@alkalinered\".",
+ "w": 1280,
+ "h": 1117
+}

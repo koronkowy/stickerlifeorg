@@ -1,0 +1,22 @@
+{
+ "id": "toorcon-white",
+ "added": "2026-12-30T08:36:14Z",
+ "title": "ToorCon (white)",
+ "year": "2019",
+ "event": "ToorCon 21",
+ "location": "San Diego, CA",
+ "place": "San Diego, CA",
+ "path": "United States/California/San Diego",
+ "evs": [
+  [
+   "ToorCon",
+   [
+    "ToorCon 21"
+   ]
+  ]
+ ],
+ "bg": "ToorCon is a hacker con in San Diego that started in 1999. See: https://toorcon.net/",
+ "alt": "White winged emblem with \"toorcon\" in white letters with a backwards \"r\" across a black gear in the middle.",
+ "w": 1280,
+ "h": 452
+}
