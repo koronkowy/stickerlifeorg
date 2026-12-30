@@ -14,7 +14,7 @@ const trim=s=>{const R=rows(s),n=s.bg?1:0,i=R.length-n-(s.extra||[]).length,T=R.
   if(left>=100)out.push([k,v.slice(0,v.lastIndexOf(' ',left)).replace(/[\s,;:.(]+$/,'')+'\u2026']);break}
  return[out,true]};
 // A sticker found at one con can be for another. When its background names that other con, the name opens that con's stickers.
-const cons=(s,v,f)=>{const N=(s.event?s.evs||[]:[]).filter(e=>!e[1].includes(s.event)).map(([a,E])=>E[0]?{t:'ed',v:E[0]}:{t:'fam',v:a});
+const cons=(s,v,f)=>{const N=(s.event?s.evs||[]:[]).flatMap(([a,E])=>E.length?E.filter(e=>e!==s.event).map(v=>({t:'ed',v})):[{t:'fam',v:a}]);
  return rich(v).flatMap(p=>{const q=typeof p==='string'&&N.find(q=>p.includes(q.v));if(!q)return[p];const i=p.indexOf(q.v);return[p.slice(0,i),f(q,q.v),p.slice(i+q.v.length)]})};
 // go(filter) opens the stickers that share a year, event, venue or city. more() opens the sticker's own page.
 const cap=(s,go,more)=>{const [R,cut]=more?trim(s):[rows(s),false];return h('dl',...R.map(([k,v])=>{const f=(q,t,full=t)=>h('button',{class:'f',type:'button',title:'See all: '+full,on:()=>go(q)},t);let d;
