@@ -1,0 +1,22 @@
+{
+ "id": "red-cursor",
+ "added": "2026-12-30T06:39:03Z",
+ "title": "Red Cursor",
+ "year": "2020",
+ "event": "0xCC 2020",
+ "location": "Virtual, Melbourne, Australia",
+ "place": "Melbourne, Australia",
+ "path": "Australia/Victoria/Melbourne",
+ "evs": [
+  [
+   "0xCC",
+   [
+    "0xCC 2020"
+   ]
+  ]
+ ],
+ "bg": "This sticker came in the package with other items from the 0xCC conference (https://0xcc.sh) from Melbourne, Australia. The conference went virtual once the COVID-19 pandemic started to develop, and swag was mailed directly to folks registered. Red Cursor is an Australian security consulting company that does penetration testing. See: https://redcursor.com.au/",
+ "alt": "Hexagon-shaped sticker with rounded corners. A white mouse cursor points straight up through a red hexagon, splitting it in two.",
+ "w": 593,
+ "h": 654
+}
