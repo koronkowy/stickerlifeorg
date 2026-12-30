@@ -6,6 +6,7 @@
  "event": "Portland OWASP 2019 Training Day",
  "location": "Vendor Table, Portland, OR",
  "place": "Portland, OR",
+ "bg": "Stackery was a Portland startup that made tools for building serverless apps on AWS. It was founded in 2016 by two early New Relic employees, and AWS bought it in 2021. See: https://www.stackery.io",
  "w": 500,
  "h": 130,
  "evs": [
