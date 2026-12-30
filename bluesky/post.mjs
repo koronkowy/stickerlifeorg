@@ -30,7 +30,10 @@ const im=await fetch(cfg.images+'/web/'+q.id+'.jpg');if(!im.ok)throw Error('pict
 const {blob}=await call('com.atproto.repo.uploadBlob',{method:'POST',headers:{'content-type':'image/jpeg',...auth},body:Buffer.from(await im.arrayBuffer())});
 const B=t=>Buffer.byteLength(t),start=B(q.text)-B(q.short);
 const tags=[...q.text.matchAll(/(?<=^|\s)#([\p{L}\p{N}_]*\p{L}[\p{L}\p{N}_]*)/gu)].map(m=>{const i=B(q.text.slice(0,m.index));return{index:{byteStart:i,byteEnd:i+B(m[0])},features:[{$type:'app.bsky.richtext.facet#tag',tag:m[1]}]}});
+// A full handle such as @0xda.de becomes a real tag that notifies them. One that Bluesky doesn't know stays plain text.
+const ats=[];for(const m of q.text.matchAll(/(?<=^|[\s(])@((?:[a-z0-9-]+\.)+[a-z][a-z0-9-]*)/gi)){const r=await call('com.atproto.identity.resolveHandle?handle='+m[1].toLowerCase()).catch(()=>null),i=B(q.text.slice(0,m.index));
+ if(r)ats.push({index:{byteStart:i,byteEnd:i+B(m[0])},features:[{$type:'app.bsky.richtext.facet#mention',did:r.did}]})}
 await post('com.atproto.repo.createRecord',{repo:me.did,collection:'app.bsky.feed.post',record:{$type:'app.bsky.feed.post',text:q.text,langs:['en'],createdAt:new Date().toISOString(),
- facets:[...tags,{index:{byteStart:start,byteEnd:start+B(q.short)},features:[{$type:'app.bsky.richtext.facet#link',uri:q.link}]}],
+ facets:[...tags,...ats,{index:{byteStart:start,byteEnd:start+B(q.short)},features:[{$type:'app.bsky.richtext.facet#link',uri:q.link}]}],
  embed:{$type:'app.bsky.embed.images',images:[{alt:q.s.alt,image:blob,aspectRatio:{width:q.s.w,height:q.s.h}}]}}},auth);
 console.log('Posted '+q.id);
