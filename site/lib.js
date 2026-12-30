@@ -3,8 +3,8 @@ const short=u=>u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
 // [text, path] for each part of a place: 'Portland, OR' gives Portland and its state. A short name like OR means the level above the part before it.
 const parts=s=>{const P=s.path.split('/');let i=P.length;return s.place.split(', ').map(t=>{const j=i?P.lastIndexOf(t,i-1):-1;i=j<0?Math.max(0,i-1):j;return[t,P.slice(0,i+1).join('/')]})};
 // Web addresses inside a caption become links, and so do the names in SITES. Everything else stays text.
-const SITES={'@koronkowy':'https://koronkowy.com','@BiaSciLab':'https://www.biascilab.com'};
-const names=t=>t.split(/(@\w+)/).map(p=>Object.hasOwn(SITES,p)?h('a',{href:SITES[p],target:'_blank',rel:'noopener'},p):p);
+const SITES={'@koronkowy':'https://koronkowy.com','@BiaSciLab':'https://www.biascilab.com',DCSTICKERSWAP:'https://bsky.app/profile/dcstickerswap.bsky.social'};
+const names=t=>t.split(/(@\w+|DCSTICKERSWAP)/).map(p=>Object.hasOwn(SITES,p)?h('a',{href:SITES[p],target:'_blank',rel:'noopener'},p):p);
 const rich=t=>t.split(/(https?:\/\/[^\s,)]+)/).map((p,i)=>i%2?h('a',{href:p.replace(/[.;]$/,''),target:'_blank',rel:'noopener'},short(p.replace(/[.;]$/,''))):names(p)).flat();
 const rows=s=>[['Title',s.title],['Year',s.year],['Event',s.event],['Location',s.location],['Creator',s.creator],['Mailed in by',s.mailed],['Scan / description credit',s.credit],['Background',s.bg],...(s.extra||[])].filter(r=>r[1]);
 const venues=s=>{let l=s.location||'';if(!l||l.includes('http'))return[];if(s.place&&l.endsWith(s.place))l=l.slice(0,-s.place.length);return l.split(', ').map(x=>x.trim()).filter(Boolean)};
