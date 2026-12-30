@@ -3,8 +3,8 @@
  "added": "2021-07-01T06:00:05Z",
  "title": "Hackerone",
  "year": "2018",
- "event": "IT SA Conference",
- "location": "Hackerone Vendor Booth, Germany (https://www.it-sa.de/en)",
+ "event": "it-sa Conference",
+ "location": "Hackerone Vendor Booth, Germany (https://www.itsa365.de/en/conference)",
  "place": "Germany",
  "credit": "https://twitter.com/devBioS",
  "w": 500,
@@ -13,7 +13,7 @@
   [
    "it-sa",
    [
-    "IT SA Conference"
+    "it-sa Conference"
    ]
   ]
  ],
