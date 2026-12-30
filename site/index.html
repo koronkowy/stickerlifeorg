@@ -29,7 +29,7 @@ main{margin-left:150px;padding:40px 0 80px;min-height:100vh}
 .mag .st{cursor:none}.one .st{cursor:zoom-in}.mag .one .st{cursor:none}
 #lens{position:fixed;width:260px;height:260px;border-radius:50%;border:3px solid #222;box-shadow:0 8px 30px #0007;pointer-events:none;display:none;z-index:20;background:#f6f6f6 no-repeat}
 .hint{color:#767676;margin:8px 0 0;font-size:12px}
-dl{margin:12px 0 0}dl div{overflow-wrap:anywhere}dt{display:inline;font-weight:700;color:#222}dd{display:inline;margin:0 0 0 4px}dl .bg{margin-top:12px}
+dl{margin:12px 0 0}dl div{overflow-wrap:anywhere}dt{display:inline;font-weight:700;color:#222}dd{display:inline;margin:0 0 0 4px}dl .bg,dl .kr{margin-top:12px}
 .ct{display:flex;gap:14px}.ct a{border:0;color:#666;display:block;position:relative}.ct a:hover{color:#c43f00}.ct a::after{content:"";position:absolute;inset:-9px -7px}
 header p .d{display:block;margin-top:8px}.ack{columns:2;list-style:none;margin:0;padding:0}.txt h3{margin:28px 0 6px}
 .more{display:flex;align-items:center;gap:12px;margin-top:18px;color:#767676;flex-wrap:wrap}
@@ -100,7 +100,7 @@ const show=(v,push=true)=>{if(push)save();cur=v;if(push)try{history.pushState(v,
 addEventListener('popstate',e=>{cur=e.state||route();draw()});
 const cols=()=>phone()?1:Math.max(1,Math.min(24,Math.floor((innerWidth-48-120)/330)));
 const wall=(L,v)=>{const n=cols(),box=h('div',{class:'wall'}),C=Array.from({length:n},()=>h('div')),H=Array(n).fill(0),end=h('div',{id:'end'});box.append(...C);let i=0;
- const add=k=>{for(const s of L.slice(i,i+k)){const c=H.indexOf(Math.min(...H));C[c].append(h('article',{'data-id':s.id},pic(s,()=>{save();show({t:'one',id:s.id,from:{...cur}})}),cap(s,show)));H[c]+=s.h/s.w*300+150}i+=k;v.n=i};
+ const add=k=>{for(const s of L.slice(i,i+k)){const c=H.indexOf(Math.min(...H)),open=()=>{save();show({t:'one',id:s.id,from:{...cur}})};C[c].append(h('article',{'data-id':s.id},pic(s,open),cap(s,show,open)));H[c]+=s.h/s.w*300+150}i+=k;v.n=i};
  add(Math.max(v.n||0,n*8));io=new IntersectionObserver(e=>{if(e[0].isIntersecting&&i<L.length){add(n*4);io.unobserve(end);io.observe(end)}},{rootMargin:'1200px'});requestAnimationFrame(()=>io?.observe(end));return[box,end]};
 const step=(d,v)=>{const L=listOf(v.from),i=L.findIndex(s=>s.id===v.id)+d;if(L[i]){cur={...v,id:L[i].id,y:phone()?Math.min(scrollY,m.offsetTop-46):0};try{history.replaceState(cur,'',url(cur))}catch{}draw()}};
 // Index
