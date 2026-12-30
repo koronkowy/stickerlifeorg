@@ -11,6 +11,7 @@ for(const f of fs.readdirSync('stickers').filter(f=>f.endsWith('.json'))){
  if(isNaN(Date.parse(s.added)))e('added must be a date');
  if(!(s.w>0&&s.h>0))e('w and h must be the picture size');
  if(s.year&&!/^(19|20)\d\d$/.test(s.year))e('year must be four digits');
+ if(s.place&&!s.path)e('place needs a path, such as United States/Oregon/Portland');
  for(const k in s)if(!KEYS.includes(k))e('unknown field '+k);
  all.push(s)}
 if(bad.length){console.error(bad.join('\n'));process.exit(1)}

@@ -51,6 +51,8 @@ Everything else is optional, so leave out what is not known:
 
 Long stories (`bg` plus `extra` over 400 characters) are shortened in the lists with a "Keep reading" link. The sticker's own page always shows everything.
 
+`place` is how the city reads (`Portland, OR`), and `path` is the whole way down to it (`United States/Oregon/Portland`), so cities that share a name stay apart.
+
 To check the files, run:
 
 ```bash

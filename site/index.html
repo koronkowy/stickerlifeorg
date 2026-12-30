@@ -89,9 +89,9 @@ const pic=(s,open)=>{const im=photo(s,s.alt||s.title+' sticker');im.dataset.id=s
 // Filters
 const GAPS={year:'Year: null',evs:'No event',path:'No location',ck:'No creator',bg:'No background'};
 const hay=s=>[...rows(s).map(r=>r[1]),s.alt,...(s.evs||[]).flat(2)].join(' ').toLowerCase();
-const T={by:v=>s=>s[v.k]===v.v,gap:v=>s=>!s[v.k],find:v=>s=>hay(s).includes(v.v.toLowerCase()),years:v=>s=>s.year&&+s.year>=v.a&&+s.year<=v.b,fam:v=>s=>s.evs?.some(e=>e[0]===v.v),ed:v=>s=>s.evs?.some(e=>e[1].includes(v.v)),loc:v=>s=>s.path===v.v||s.path?.startsWith(v.v+'/'),venue:v=>s=>venues(s).includes(v.v)};
+const T={by:v=>s=>s[v.k]===v.v,gap:v=>s=>!s[v.k],find:v=>s=>hay(s).includes(v.v.toLowerCase()),years:v=>s=>s.year&&+s.year>=v.a&&+s.year<=v.b,fam:v=>s=>s.evs?.some(e=>e[0]===v.v),ed:v=>s=>s.evs?.some(e=>e[1].includes(v.v)),loc:v=>s=>s.path===v.v||s.path?.startsWith(v.v+'/'),venue:v=>s=>venues(s).includes(v.v)&&(!v.p||s.path===v.p)};
 const listOf=v=>T[v.t]?A.filter(T[v.t](v)):A;
-const nameOf=v=>v.t==='gap'?GAPS[v.k]:v.t==='find'?'search':v.t==='years'?(v.a===v.b?String(v.a):v.a+' to '+v.b):v.t==='loc'?v.v.split('/').pop():v.t==='index'?'Index':v.v||'Home';
+const nameOf=v=>v.t==='gap'?GAPS[v.k]:v.t==='find'?'search':v.t==='years'?(v.a===v.b?String(v.a):v.a+' to '+v.b):v.t==='loc'?v.v.split('/').reverse().join(', '):v.t==='index'?'Index':v.v||'Home';
 let cur={t:'home'},io;
 const save=()=>{cur.y=scrollY;try{history.replaceState({...cur},'')}catch{}};
 const url=v=>v.t==='one'?BASE+'s/'+v.id+'/':BASE+(v.t==='index'||v.t==='about'?'#'+v.t:'');
@@ -99,6 +99,8 @@ const route=()=>{const k=location.hash.slice(1),id=location.pathname.match(/\/s\
 const show=(v,push=true)=>{if(push)save();cur=v;if(push)try{history.pushState(v,'',url(v))}catch{}draw()};
 addEventListener('popstate',e=>{cur=e.state||route();draw()});
 const cols=()=>phone()?1:Math.max(1,Math.min(24,Math.floor((innerWidth-48-120)/330)));
+// A place heading reads 'Portland, Oregon, United States', and each level above opens its own list.
+const heading=v=>{if(v.t!=='loc')return h('h2',v.t==='find'?'Index':nameOf(v));const P=v.v.split('/');return h('h2',P.at(-1),...P.slice(0,-1).map((t,i)=>[t,P.slice(0,i+1).join('/')]).reverse().flatMap(([t,p])=>[', ',h('button',{class:'f',type:'button',title:'See all: '+t,on:()=>show({t:'loc',v:p})},t)]))};
 // Wide screens: pages that can't fill every column get a narrower, centered page. Search keeps its width so it holds still while you type.
 const span=v=>{const n=cols();return n<4||['home','index','find'].includes(v.t)?n:v.t==='one'||v.t==='about'?5/3:Math.max(2,Math.min(n,listOf(v).length))};
 const wall=(L,v)=>{const n=span(v),box=h('div',{class:'wall'}),C=Array.from({length:n},()=>h('div')),H=Array(n).fill(0),end=h('div',{id:'end'});box.append(...C);let i=0;
@@ -138,7 +140,7 @@ const draw=(anchor)=>{const v=cur;io?.disconnect();io=null;lens.style.display='n
   h('h3','Support the archive'),h('p','You can ',link('https://donorbox.org/support-stickerlife-org','donate here'),'.'),
   h('h3','Acknowledgments'),h('p','This project would not exist without the efforts of everyone listed below. Your contributions either in stickers or support have made this archive happen.'),
   h('ul',{class:'ack'},...ACK.map(([n,b])=>h('li',b?link('https://bsky.app/profile/'+b,n):n))))];
- else{const L=listOf(v);out=[...(v.t==='home'?[]:[h('h2',v.t==='find'?'Index':nameOf(v)),v.t==='find'&&grep(v.v),h('p',{class:'sub',role:'status'},v.t==='find'&&!L.length?'Nothing matches \u201c'+v.v+'\u201d.':L.length+(L.length===1?' sticker':' stickers')+(v.t==='find'?(L.length===1?' matches':' match')+' \u201c'+v.v+'\u201d':'')+(v.t==='gap'?'. If you know, tell us on Bluesky or at admin@stickerlife.org.':'')),...(v.t==='years'?[years(v.a,v.b,(a,b)=>{cur={t:'years',a,b};try{history.replaceState(cur,'',url(cur))}catch{}draw()})]:[])]),...wall(L,v)]}
+ else{const L=listOf(v);out=[...(v.t==='home'?[]:[heading(v),v.t==='find'&&grep(v.v),h('p',{class:'sub',role:'status'},v.t==='find'&&!L.length?'Nothing matches \u201c'+v.v+'\u201d.':L.length+(L.length===1?' sticker':' stickers')+(v.t==='find'?(L.length===1?' matches':' match')+' \u201c'+v.v+'\u201d':'')+(v.t==='gap'?'. If you know, tell us on Bluesky or at admin@stickerlife.org.':'')),...(v.t==='years'?[years(v.a,v.b,(a,b)=>{cur={t:'years',a,b};try{history.replaceState(cur,'',url(cur))}catch{}draw()})]:[])]),...wall(L,v)]}
  document.title=v.t==='one'?by[v.id].title+' | stickerlife.org':v.t==='home'?'stickerlife.org':nameOf(v)+' | stickerlife.org';
  m.replaceChildren(...out.filter(x=>x!==false));
  const on=v.t==='home'||v.t==='one'&&v.from.t==='home'?'home':v.t==='about'?'about':'index';
