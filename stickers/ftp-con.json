@@ -1,0 +1,18 @@
+{
+ "id": "ftp-con",
+ "added": "2026-12-30T08:03:17Z",
+ "title": "ftp://con",
+ "event": "ftp://con",
+ "evs": [
+  [
+   "ftp://con",
+   [
+    "ftp://con"
+   ]
+  ]
+ ],
+ "bg": "ftp://con is a volunteer-run, antifascist hacker conference. The 2023 one was held online. See: https://www.ftpcon.com/",
+ "alt": "Long, thin black sticker with \"ftp://con\" in chunky red pixel letters.",
+ "w": 1280,
+ "h": 175
+}
