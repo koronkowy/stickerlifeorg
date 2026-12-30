@@ -1,0 +1,22 @@
+{
+ "id": "shellcon-2020-pirate-ship",
+ "added": "2026-12-30T08:55:16Z",
+ "title": "ShellCon 2020 - Pirate Ship",
+ "year": "2020",
+ "event": "ShellCon 2020",
+ "evs": [
+  [
+   "ShellCon",
+   [
+    "ShellCon 2020"
+   ]
+  ]
+ ],
+ "location": "Virtual, Los Angeles, CA",
+ "place": "Los Angeles, CA",
+ "path": "United States/California/Los Angeles",
+ "bg": "ShellCon is an infosec conference held in the beach cities of Los Angeles. It went virtual in 2020 because of the COVID-19 pandemic, and this sticker was mailed out. The QR code goes to https://shellcon.io. See: https://2020.shellcon.io",
+ "alt": "Square sticker of a black pirate ship silhouette on teal water under a tan sky with white rings around the sun. The main sail has the ShellCon logo and a QR code, a smaller sail has a pixel skull, a banner reads \"2020\", and a mermaid sits on the bow.",
+ "w": 1251,
+ "h": 1260
+}

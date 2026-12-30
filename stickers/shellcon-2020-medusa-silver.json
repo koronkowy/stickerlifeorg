@@ -1,0 +1,22 @@
+{
+ "id": "shellcon-2020-medusa-silver",
+ "added": "2026-12-30T08:56:46Z",
+ "title": "ShellCon 2020 - Medusa (Silver)",
+ "year": "2020",
+ "event": "ShellCon 2020",
+ "evs": [
+  [
+   "ShellCon",
+   [
+    "ShellCon 2020"
+   ]
+  ]
+ ],
+ "location": "Virtual, Los Angeles, CA",
+ "place": "Los Angeles, CA",
+ "path": "United States/California/Los Angeles",
+ "bg": "ShellCon is an infosec conference held in the beach cities of Los Angeles. It went virtual in 2020 because of the COVID-19 pandemic, and this sticker was mailed out. See: https://2020.shellcon.io",
+ "alt": "Silver rectangular sticker with a glitchy green Medusa whose black snake hair is made of cables ending in USB, audio and network plugs. Her headband reads \"shellcon.io\". White text reads \"ShellCon 2020, Hack. Share. Include. Grow.\" and \"Infosec Virtual Conference, Oct 9-10 2020\".",
+ "w": 1280,
+ "h": 969
+}

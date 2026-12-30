@@ -1,0 +1,22 @@
+{
+ "id": "shellcon-2020-message-in-a-bottle",
+ "added": "2026-12-30T08:55:46Z",
+ "title": "ShellCon 2020 - Message in a Bottle",
+ "year": "2020",
+ "event": "ShellCon 2020",
+ "evs": [
+  [
+   "ShellCon",
+   [
+    "ShellCon 2020"
+   ]
+  ]
+ ],
+ "location": "Virtual, Los Angeles, CA",
+ "place": "Los Angeles, CA",
+ "path": "United States/California/Los Angeles",
+ "bg": "ShellCon is an infosec conference held in the beach cities of Los Angeles. It went virtual in 2020 because of the COVID-19 pandemic, and this sticker was mailed out. The QR code goes to https://shellcon.io. See: https://2020.shellcon.io",
+ "alt": "Square sticker of a corked green bottle floating in blue-green waves with an envelope inside. The envelope has a QR code on it. The ShellCon 2020 logo with \"Hack. Share. Include. Grow.\" is in the top left.",
+ "w": 1244,
+ "h": 1235
+}
