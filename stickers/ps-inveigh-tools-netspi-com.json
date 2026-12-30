@@ -6,7 +6,7 @@
  "event": "Portland OWASP 2019 Training Day",
  "location": "Portland, OR",
  "place": "Portland, OR",
- "bg": "Official sticker from NetSPI found at Portland OWASP’s annual Training Day on the misc. vendor table. See: https://blog.netspi.com/inveigh-whats-new-in-version-1-4/",
+ "bg": "Official sticker from NetSPI found at Portland OWASP’s annual Training Day on the misc. vendor table. NetSPI is a penetration testing company. Inveigh is a tool by Kevin Robertson for spoofing and capturing traffic on Windows networks. See: https://blog.netspi.com/inveigh-whats-new-in-version-1-4/",
  "w": 500,
  "h": 101,
  "evs": [
