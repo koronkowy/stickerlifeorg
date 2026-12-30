@@ -36,7 +36,7 @@ How It Works
 
 - `bluesky/` - Posts waiting to go out on Bluesky, see [the note there](bluesky/queue/README.md)
 
-Pictures are not in this repo. They live in storage as `web/<id>.jpg` (up to 1280 px wide) and `thumb/<id>.jpg` (500 px wide), under the address in `config.json`.
+Pictures are not in this repo. They live at images.stickerlife.org as `web/<id>.jpg` (up to 1280 px wide) and `thumb/<id>.jpg` (500 px wide). That address is set in `config.json`.
 
 Sticker Fields
 ===============
@@ -53,7 +53,7 @@ Long stories (`bg` plus `extra` over 400 characters) are shortened in the lists 
 
 `event` is where a sticker was found. If it was made for a different con, add that con to `evs` too, so it shows in the Index, and name it in `bg`. The name becomes a link to that con's stickers.
 
-`place` is how the city reads (`Portland, OR`), and `path` is the whole way down to it (`United States/Oregon/Portland`), so cities that share a name stay apart.
+`place` is how the city reads (`Portland, OR`), and `path` is the whole way down to it (`United States/Oregon/Portland`), so cities that share a name stay apart. A sticker with a `place` always needs a `path`.
 
 To check the files, run:
 
