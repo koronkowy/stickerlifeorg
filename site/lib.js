@@ -13,11 +13,15 @@ const trim=s=>{const R=rows(s),n=s.bg?1:0,i=R.length-n-(s.extra||[]).length,T=R.
  for(const [k,v] of T){if(v.length<=left){out.push([k,v]);left-=v.length;continue}
   if(left>=100)out.push([k,v.slice(0,v.lastIndexOf(' ',left)).replace(/[\s,;:.(]+$/,'')+'\u2026']);break}
  return[out,true]};
+// A sticker found at one con can be for another. When its background names that other con, the name opens that con's stickers.
+const cons=(s,v,f)=>{const N=(s.event?s.evs||[]:[]).filter(e=>!e[1].includes(s.event)).map(([a,E])=>E[0]?{t:'ed',v:E[0]}:{t:'fam',v:a});
+ return rich(v).flatMap(p=>{const q=typeof p==='string'&&N.find(q=>p.includes(q.v));if(!q)return[p];const i=p.indexOf(q.v);return[p.slice(0,i),f(q,q.v),p.slice(i+q.v.length)]})};
 // go(filter) opens the stickers that share a year, event, venue or city. more() opens the sticker's own page.
 const cap=(s,go,more)=>{const [R,cut]=more?trim(s):[rows(s),false];return h('dl',...R.map(([k,v])=>{const f=(q,t,full=t)=>h('button',{class:'f',type:'button',title:'See all: '+full,on:()=>go(q)},t);let d;
  if(go&&k==='Year')d=[f({t:'years',a:+v,b:+v},v)];
  else if(go&&k==='Event')d=[f({t:'by',k:'event',v},v)];
  else if(go&&k==='Location'&&!v.includes('http')){const V=venues(s);d=V.flatMap((x,i)=>[i?', ':'',f({t:'venue',v:x,...(s.path&&x!=='Virtual'?{p:s.path}:{})},x)]);if(s.place&&v.endsWith(s.place))d.push(...parts(s).flatMap(([t,p],i)=>[i||V.length?', ':'',f({t:'loc',v:p},t,p.split('/').reverse().join(', '))]))}
+ else if(go&&k==='Background')d=cons(s,v,f);
  else d=rich(v);return h('div',k==='Background'?{class:'bg'}:null,h('dt',k+':'),h('dd',...d))}),cut&&h('div',{class:'kr'},h('button',{class:'f',type:'button','aria-label':'Keep reading about '+s.title,on:more},'Keep reading')))};
 // Pictures: thumb for the wall, web for a sticker's page and the magnifier.
 const photo=(s,alt)=>h('img',{alt,width:s.w,height:s.h,loading:'lazy',decoding:'async',src:IMAGES+'/thumb/'+s.id+'.jpg'});

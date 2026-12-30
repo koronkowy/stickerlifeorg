@@ -6,6 +6,7 @@
  "event": "DEFCON 27",
  "location": "DCSTICKERSWAP, Las Vegas, NV",
  "place": "Las Vegas, NV",
+ "bg": "This sticker is for BSides Las Vegas 2019.",
  "extra": [
   [
    "Text",
@@ -24,7 +25,7 @@
   [
    "BSides",
    [
-    "BSides Las Vegas"
+    "BSides Las Vegas 2019"
    ]
   ]
  ],

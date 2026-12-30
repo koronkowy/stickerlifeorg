@@ -51,6 +51,8 @@ Everything else is optional, so leave out what is not known:
 
 Long stories (`bg` plus `extra` over 400 characters) are shortened in the lists with a "Keep reading" link. The sticker's own page always shows everything.
 
+`event` is where a sticker was found. If it was made for a different con, add that con to `evs` too, so it shows in the Index, and name it in `bg`. The name becomes a link to that con's stickers.
+
 `place` is how the city reads (`Portland, OR`), and `path` is the whole way down to it (`United States/Oregon/Portland`), so cities that share a name stay apart.
 
 To check the files, run:
