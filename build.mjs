@@ -1,7 +1,7 @@
 // Turns stickers/*.json and site/ into dist/. Run: node build.mjs   Check only: node build.mjs --check
 import fs from 'node:fs';
 const cfg=JSON.parse(fs.readFileSync('config.json','utf8')),bad=[],all=[];
-const KEYS=['id','added','title','year','event','evs','location','place','path','creator','ck','mailed','credit','bg','extra','alt','w','h'];
+const KEYS=['id','added','title','year','event','for','evs','location','place','path','creator','ck','mailed','credit','bg','extra','alt','w','h'];
 for(const f of fs.readdirSync('stickers').filter(f=>f.endsWith('.json'))){
  let s;try{s=JSON.parse(fs.readFileSync('stickers/'+f,'utf8'))}catch(e){bad.push(f+': not valid JSON');continue}
  const e=m=>bad.push(f+': '+m);
@@ -11,6 +11,7 @@ for(const f of fs.readdirSync('stickers').filter(f=>f.endsWith('.json'))){
  if(isNaN(Date.parse(s.added)))e('added must be a date');
  if(!(s.w>0&&s.h>0))e('w and h must be the picture size');
  if(s.year&&!/^(19|20)\d\d$/.test(s.year))e('year must be four digits');
+ if(s.for&&!(s.evs||[]).flat(2).includes(s.for))e('for must be one of the names in evs');
  if(s.place&&!s.path)e('place needs a path, such as United States/Oregon/Portland');
  for(const k in s)if(!KEYS.includes(k))e('unknown field '+k);
  all.push(s)}

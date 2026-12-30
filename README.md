@@ -47,9 +47,11 @@ Only these are required:
 
 Everything else is optional, so leave out what is not known:
 
-- `year`, `event`, `evs`, `location`, `place`, `path`, `creator`, `ck`, `mailed`, `credit`, `bg`, `extra`
+- `year`, `event`, `for`, `evs`, `location`, `place`, `path`, `creator`, `ck`, `mailed`, `credit`, `bg`, `extra`
 
 Long stories (`bg` plus `extra` over 400 characters) are shortened in the lists with a "Keep reading" link. The sticker's own page always shows everything.
+
+`for` is the con a sticker was made for, when it was picked up somewhere else. `event` then reads as "Found at", and the sticker is listed under both.
 
 `place` is how the city reads (`Portland, OR`), and `path` is the whole way down to it (`United States/Oregon/Portland`), so cities that share a name stay apart.
 

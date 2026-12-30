@@ -4,6 +4,7 @@
  "title": "@bosides",
  "year": "2019",
  "event": "DEFCON 27",
+ "for": "BSides Las Vegas 2019",
  "location": "DCSTICKERSWAP, Las Vegas, NV",
  "place": "Las Vegas, NV",
  "extra": [
@@ -24,7 +25,7 @@
   [
    "BSides",
    [
-    "BSides Las Vegas"
+    "BSides Las Vegas 2019"
    ]
   ]
  ],
