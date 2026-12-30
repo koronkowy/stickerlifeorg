@@ -1,0 +1,22 @@
+{
+ "id": "commonwealth-bank",
+ "added": "2026-12-30T06:55:00Z",
+ "title": "Commonwealth Bank",
+ "year": "2020",
+ "event": "0xCC 2020",
+ "location": "Virtual, Melbourne, Australia",
+ "place": "Melbourne, Australia",
+ "path": "Australia/Victoria/Melbourne",
+ "evs": [
+  [
+   "0xCC",
+   [
+    "0xCC 2020"
+   ]
+  ]
+ ],
+ "bg": "This sticker came in the package with other items from the 0xCC conference (https://0xcc.sh) from Melbourne, Australia. The conference went virtual once the COVID-19 pandemic started to develop, and swag was mailed directly to folks registered. This is the Commonwealth Bank of Australia’s diamond logo. The bank dropped the black corner in October 2020. See: https://www.commbank.com.au/",
+ "alt": "Small diamond-shaped sticker with a white border. The diamond is mostly golden yellow, with a black wedge along its lower right side.",
+ "w": 854,
+ "h": 854
+}
