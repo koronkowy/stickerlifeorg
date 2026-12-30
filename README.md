@@ -49,6 +49,8 @@ Everything else is optional, so leave out what is not known:
 
 - `year`, `event`, `evs`, `location`, `place`, `path`, `creator`, `ck`, `mailed`, `credit`, `bg`, `extra`
 
+Long stories (`bg` plus `extra` over 400 characters) are shortened in the lists with a "Keep reading" link. The sticker's own page always shows everything.
+
 To check the files, run:
 
 ```bash
