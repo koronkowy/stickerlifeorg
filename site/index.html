@@ -138,7 +138,7 @@ const draw=(anchor)=>{const v=cur;io?.disconnect();io=null;lens.style.display='n
   h('ul',{class:'ack'},...ACK.map(([n,b])=>h('li',b?link('https://bsky.app/profile/'+b,n):n))))];
  else{const L=listOf(v);out=[...(v.t==='home'?[]:[h('h2',v.t==='find'?'Index':nameOf(v)),v.t==='find'&&grep(v.v),h('p',{class:'sub',role:'status'},v.t==='find'&&!L.length?'Nothing matches \u201c'+v.v+'\u201d.':L.length+(L.length===1?' sticker':' stickers')+(v.t==='find'?(L.length===1?' matches':' match')+' \u201c'+v.v+'\u201d':'')+(v.t==='gap'?'. If you know, tell us on Bluesky or at admin@stickerlife.org.':'')),...(v.t==='years'?[years(v.a,v.b,(a,b)=>{cur={t:'years',a,b};try{history.replaceState(cur,'',url(cur))}catch{}draw()})]:[])]),...wall(L,v)]}
  document.title=v.t==='one'?by[v.id].title+' | stickerlife.org':v.t==='home'?'stickerlife.org':nameOf(v)+' | stickerlife.org';
- m.replaceChildren(...out);
+ m.replaceChildren(...out.filter(x=>x!==false));
  const on=v.t==='home'||v.t==='one'&&v.from.t==='home'?'home':v.t==='about'?'about':'index';
  $('nav').replaceChildren(...[['home','Home'],['index','Index'],['rand','Random'],['about','About']].map(([t,l])=>h('button',{type:'button',...(on===t?{'aria-current':'page'}:{}),on:()=>{t==='rand'?show({t:'one',id:A[Math.floor(Math.random()*A.length)].id,from:{t:'home'}}):show({t})}},l)));
  const a=anchor&&m.querySelector('[data-id="'+anchor+'"]');
