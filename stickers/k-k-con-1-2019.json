@@ -6,7 +6,7 @@
  "event": "DEFCON 27",
  "location": "DCSTICKERSWAP, Las Vegas, NV",
  "place": "Las Vegas, NV",
- "bg": "This sticker is for Kākācon, a hacker con in New Zealand. See: https://www.kākācon.nz/ and https://twitter.com/kakaconnz/",
+ "bg": "This sticker is for Kākācon #1. Kākācon is a hacker con in New Zealand, held as a bush walk at the Zealandia wildlife sanctuary in Wellington. The kākā is a native New Zealand parrot. See: https://www.kākācon.nz/ and https://twitter.com/kakaconnz/",
  "w": 500,
  "h": 505,
  "evs": [
@@ -18,7 +18,9 @@
   ],
   [
    "Kākācon",
-   []
+   [
+    "Kākācon #1"
+   ]
   ]
  ],
  "path": "United States/Nevada/Las Vegas",
