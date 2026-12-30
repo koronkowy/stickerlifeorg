@@ -99,7 +99,9 @@ const route=()=>{const k=location.hash.slice(1),id=location.pathname.match(/\/s\
 const show=(v,push=true)=>{if(push)save();cur=v;if(push)try{history.pushState(v,'',url(v))}catch{}draw()};
 addEventListener('popstate',e=>{cur=e.state||route();draw()});
 const cols=()=>phone()?1:Math.max(1,Math.min(24,Math.floor((innerWidth-48-120)/330)));
-const wall=(L,v)=>{const n=cols(),box=h('div',{class:'wall'}),C=Array.from({length:n},()=>h('div')),H=Array(n).fill(0),end=h('div',{id:'end'});box.append(...C);let i=0;
+// Wide screens: pages that can't fill every column get a narrower, centered page. Search keeps its width so it holds still while you type.
+const span=v=>{const n=cols();return n<4||['home','index','find'].includes(v.t)?n:v.t==='one'||v.t==='about'?5/3:Math.max(2,Math.min(n,listOf(v).length))};
+const wall=(L,v)=>{const n=span(v),box=h('div',{class:'wall'}),C=Array.from({length:n},()=>h('div')),H=Array(n).fill(0),end=h('div',{id:'end'});box.append(...C);let i=0;
  const add=k=>{for(const s of L.slice(i,i+k)){const c=H.indexOf(Math.min(...H)),open=()=>{save();show({t:'one',id:s.id,from:{...cur}})};C[c].append(h('article',{'data-id':s.id},pic(s,open),cap(s,show,open)));H[c]+=s.h/s.w*300+150}i+=k;v.n=i};
  add(Math.max(v.n||0,n*8));io=new IntersectionObserver(e=>{if(e[0].isIntersecting&&i<L.length){add(n*4);io.unobserve(end);io.observe(end)}},{rootMargin:'1200px'});requestAnimationFrame(()=>io?.observe(end));return[box,end]};
 const step=(d,v)=>{const L=listOf(v.from),i=L.findIndex(s=>s.id===v.id)+d;if(L[i]){cur={...v,id:L[i].id,y:phone()?Math.min(scrollY,m.offsetTop-46):0};try{history.replaceState(cur,'',url(cur))}catch{}draw()}};
@@ -122,7 +124,7 @@ const index=()=>[h('h2','Index'),grep(),h('div',{class:'idx'},
  h('section',{class:'wide'},h('h3','Year'),years(cur.a||Y0,cur.b||Y1,(a,b)=>{cur.a=a;cur.b=b;show({t:'years',a,b})}),h('div',{class:'chips'},...[...new Set(Y)].sort((a,b)=>a-b).map(y=>h('button',{class:'l',type:'button',on:()=>show({t:'years',a:y,b:y})},y+' ('+count({t:'years',a:y,b:y})+')')),h('button',{class:'l',type:'button',title:'Stickers with no known year',on:()=>show({t:'gap',k:'year'})},'null ('+count({t:'gap',k:'year'})+')'))),
  h('section',h('h3','Event'),gap('evs'),...events()),h('section',h('h3','Location'),gap('path'),...places(),row('Virtual',{t:'venue',v:'Virtual'})),h('section',h('h3','Creator'),gap('ck'),...makers()),
  h('section',h('h3','Story'),gap('bg'),h('p',{class:'sub'},'Made one of these, or know where it came from? Tell us.'),contact()))];
-const draw=(anchor)=>{const v=cur;io?.disconnect();io=null;lens.style.display='none';$('wrap').style.setProperty('--n',cols());let out;
+const draw=(anchor)=>{const v=cur;io?.disconnect();io=null;lens.style.display='none';$('wrap').style.setProperty('--n',span(v));let out;
  if(v.t==='one'){const s=by[v.id],L=listOf(v.from),i=L.indexOf(s);
   const back=()=>{const f=v.from;cur=f;try{history.pushState(f,'',url(f))}catch{}draw()};
   out=[h('div',{class:'one'},h('div',{class:'bar'},h('button',{type:'button',on:back},'\u2190 Back',h('span',{class:'to'},' to '+nameOf(v.from))),h('div',h('button',{type:'button',on:()=>step(-1,v),...(i<1?{disabled:''}:{})},'Previous'),(i+1)+' of '+L.length,h('button',{type:'button',on:()=>step(1,v),...(i===L.length-1?{disabled:''}:{})},'Next'))),pic(s),mouse&&h('p',{class:'hint'},'Click the sticker to magnify it.'),cap(s,show),h('div',{class:'more'},'Know more about this sticker?',contact(s.title)))]}
@@ -146,7 +148,7 @@ const draw=(anchor)=>{const v=cur;io?.disconnect();io=null;lens.style.display='n
 $('logo').onclick=$('name').onclick=()=>show({t:'home'});
 addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.metaKey||e.ctrlKey||e.altKey)return;if(e.key==='z'&&mouse&&!phone())flip('mag');if(cur.t!=='one')return;if(e.key==='ArrowRight')step(1,cur);if(e.key==='ArrowLeft')step(-1,cur);if(e.key==='Escape')opt.mag?flip('mag'):m.querySelector('.bar button').click()});
 // Bigger or smaller window, or browser zoom: refit the columns and stay on the same sticker
-let last=cols();addEventListener('resize',()=>{if(cols()===last)return;last=cols();const f=[...m.querySelectorAll('article')].filter(e=>e.getBoundingClientRect().bottom>80).sort((a,b)=>a.getBoundingClientRect().top-b.getBoundingClientRect().top)[0];const top=scrollY<50;if(cur.t!=='one'&&cur.t!=='index')draw(top?null:f?.dataset.id);else $('wrap').style.setProperty('--n',last)});
+let last=cols();addEventListener('resize',()=>{if(cols()===last)return;last=cols();const f=[...m.querySelectorAll('article')].filter(e=>e.getBoundingClientRect().bottom>80).sort((a,b)=>a.getBoundingClientRect().top-b.getBoundingClientRect().top)[0];const top=scrollY<50;if(cur.t!=='one'&&cur.t!=='index')draw(top?null:f?.dataset.id);else $('wrap').style.setProperty('--n',span(cur))});
 cur=route();
 paint();draw()}
 </script></body></html>
