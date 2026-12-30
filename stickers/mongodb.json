@@ -3,6 +3,7 @@
  "added": "2021-06-21T12:25:54Z",
  "title": "MongoDB",
  "mailed": "Dany (@cybersecpisces)",
+ "bg": "MongoDB is a database that stores data as documents instead of tables. See: https://www.mongodb.com",
  "w": 500,
  "h": 223,
  "alt": "The MongoDB logo: a green leaf beside the name, with \"mongo\" in black and \"DB\" in brown."
