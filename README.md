@@ -3,7 +3,7 @@
 <img width="19.3%" alt="The stickerlife.org home page on a phone, one column of stickers with the menu on top" src=".github/screenshot-phone.jpg">
 </p>
 
-Location: https://koronkowy.github.io/stickerlifeorg/
+Location: https://stickerlife.org/
 
 stickerlife.org
 ========
