@@ -1,0 +1,13 @@
+{
+ "id": "koruza-laser-internet",
+ "added": "2026-12-30T13:05:47Z",
+ "title": "KORUZA Laser Internet",
+ "year": "2018",
+ "location": "CtrlH or PASCAL hackerspace, Portland, OR",
+ "place": "Portland, OR",
+ "path": "United States/Oregon/Portland",
+ "bg": "KORUZA is an open source system that sends internet between buildings on beams of infrared light, up to 100 meters. It started as a student project by Luka Mustafa, and is from IRNAS in Slovenia. See: https://nlnet.nl/project/koruza/",
+ "alt": "Yellow square sticker with a black warning triangle. Inside it, three devices, two of them labeled \"koruza\", bounce a beam back and forth. Text below reads \"Laser Internet\" and \"www.koruza.net\".",
+ "w": 1167,
+ "h": 1170
+}
