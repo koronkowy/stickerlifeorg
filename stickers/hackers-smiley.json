@@ -1,0 +1,22 @@
+{
+ "id": "hackers-smiley",
+ "added": "2026-12-30T08:35:14Z",
+ "title": "Hackers Smiley",
+ "year": "2019",
+ "event": "ToorCon 21",
+ "location": "San Diego, CA",
+ "place": "San Diego, CA",
+ "path": "United States/California/San Diego",
+ "evs": [
+  [
+   "ToorCon",
+   [
+    "ToorCon 21"
+   ]
+  ]
+ ],
+ "bg": "0xDade uses this smiley with an eye patch as his icon. It’s originally from the 1995 movie Hackers. See: https://0xda.de and https://bsky.app/profile/0xda.de",
+ "alt": "Round yellow smiley face with a thick black outline, wearing a black eye patch.",
+ "w": 1177,
+ "h": 1246
+}
